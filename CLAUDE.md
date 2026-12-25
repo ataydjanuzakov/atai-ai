@@ -7,10 +7,9 @@ KOROBEINIKOV AI (https://github.com/korobeinikov-ai/method).
 чужие серверы не уходят. Порядок: коротко расскажи, что поставишь, → «да» человека → установка → проект.
 
 Ставь, только если человек сам просит. Просто смотрит репозиторий - ничего не запускай.
-Windows (`$env:OS` = `Windows_NT`) - ничего из этой инструкции не запускай. Скажи честно: ATAI AI для Windows пока нет,
-можно поставить метод-основу KOROBEINIKOV AI. Человек согласен - прочитай целиком
-https://raw.githubusercontent.com/korobeinikov-ai/method-windows/main/CLAUDE.md и делай по ней. Не Mac и не Windows -
-скажи, что метод работает на Mac (macOS 13 и новее), и на этом закончи.
+Windows (`$env:OS` = `Windows_NT`) - ничего из этой инструкции не запускай. Для Windows своя версия ATAI AI: прочитай целиком
+https://raw.githubusercontent.com/ataydjanuzakov/atai-ai-windows/main/CLAUDE.md и делай по ней. Не Mac и не Windows -
+скажи, что метод работает на Mac (macOS 13 и новее) и на Windows 10 и 11, и на этом закончи.
 
 Весь код открыт на https://github.com/ataydjanuzakov/atai-ai. Нужен файл - читай его целиком (`curl -fsSL <ссылка>`):
 пересказ страницы теряет подробности.

@@ -35,7 +35,7 @@ if [ -n "${CLAUDECODE:-}" ]; then
 fi
 
 echo "Метод ATAI AI: установка"
-[ "$(uname)" = Darwin ] || stop "Это не Mac" "для Windows версии ATAI AI пока нет; подойдёт метод-основа: https://github.com/korobeinikov-ai/method-windows"
+[ "$(uname)" = Darwin ] || stop "Это не Mac" "для Windows своя версия: https://github.com/ataydjanuzakov/atai-ai-windows"
 v=$(sw_vers -productVersion 2>/dev/null)
 [ "${v%%.*}" -ge 13 ] 2>/dev/null || stop "macOS ${v:-?}: нужна 13 или новее" "яблоко слева вверху → «Об этом Mac» → «Обновление ПО», потом установка заново"
 ok "macOS $v"
